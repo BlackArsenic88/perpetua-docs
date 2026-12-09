@@ -107,4 +107,4 @@ Goods are our responsibility until you, or someone you named, receive them. If a
 
 Email: abraham_doe@vynues.com and please include your order number.
 
-Nothing in this policy limits any right you have under consumer law. See also our [Refund and Return Policy](veralux_refund_policy.md), [Terms of Use](veralux_terms_of_use.md) and [Privacy Policy](veralux_privacy_policy.md).
+Nothing in this policy limits any right you have under consumer law. See also our [Privacy Policy](veralux_privacy_policy.md), [Return Policy](veralux_return_policy.md), and [Terms of Use](veralux_terms_of_use.md).
