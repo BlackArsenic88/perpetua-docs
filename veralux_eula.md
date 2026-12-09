@@ -29,7 +29,3 @@ Apps made available through the App Store are licensed, not sold, to you. Your l
 * If you are a citizen of any European Union country or Switzerland, Norway or Iceland, the governing law and forum shall be the laws and courts of your usual place of residence.
 
 Specifically excluded from application to this Agreement is that law known as the United Nations Convention on the International Sale of Goods.
-
----
-
-> **Note for the developer:** This is Apple's official Standard EULA template (from [Apple's Licensed Application End User License Agreement reference](https://developer.apple.com/support/terms/standard-eula/)), used as-is with only the two bracketed cross-reference notes above added (paragraphs b and d) and the introduction adapted for Veralux. You do not need to write a custom EULA unless you want terms different from Apple's default; the [Terms of Use](veralux_terms_of_use.md) already covers Veralux-specific matters (ordering, delivery, returns, third-party brands, the Amazon affiliate disclosure and the sizing disclaimer) that sit alongside this standard agreement. Google Play does not use Apple's EULA, so the Terms of Use are the license for Android users. The Terms of Use also have to be accepted or linked at purchase time; link them from the Welcome screen and the checkout screens before release.
