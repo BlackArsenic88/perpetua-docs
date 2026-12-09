@@ -159,5 +159,5 @@ We may update this Privacy Policy from time to time, for example when we add a s
 
 If you have any questions, concerns, or requests regarding this Privacy Policy, please contact us:
 
-* **Email:** abrahamdoe@gmail.com
+* **Email:** abraham_doe@vynues.com
 * **Website:** https://blackarsenic88.github.io/perpetua-docs/veralux_privacy_policy.html
