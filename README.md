@@ -50,8 +50,10 @@ Then it chooses one piece per slot so that colours and patterns go together and 
 Your measurements, preferences and address are stored **on your device only**. They are not used for tracking and are not sent to analytics. You can delete everything from **Profile > Settings > Delete my data**.
 
 ## Docs
-- [Privacy Policy](veralux_privacy_policy.md)
 - [EULA](veralux_eula.md)
+- [Privacy Policy](veralux_privacy_policy.md)
+- [Return Policy](veralux_return_policy.md)
+- [Shipping Policy](veralux_shipping_policy.md)
 - [Terms of Use](veralux_terms_of_use.md)
 
 ## License
