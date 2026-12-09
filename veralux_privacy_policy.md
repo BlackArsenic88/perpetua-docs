@@ -130,15 +130,4 @@ We may update this Privacy Policy from time to time, for example when we add a s
 
 If you have any questions, concerns, or requests regarding this Privacy Policy, please contact us:
 
-* **Email:** abrahamdoe@gmail.com
-* **Website:** *[insert a hosted URL for this policy before App Store submission; see note below]*
-
-> **Note for the developer:** This policy describes Veralux **with live ordering switched on** (the store listing in `docs/veralux_ad_copy.json` promises "Buy the entire capsule"). It is deliberately broader than the current prototype build, in which payment is a simulated gateway that accepts only Stripe test cards, supplier ordering produces a manifest file instead of contacting a supplier, and nothing is transmitted (`docs/privacy.md`). Do not publish it for a build that behaves differently from what it says, and check each of these before submission:
->
-> 1. **Backend and servers.** `src/services/remote/` is not implemented yet (Phase 8). Section 1(C) and Section 6 assume a backend that receives and stores order records. If orders go straight from the device to the suppliers with no server of yours, rewrite those sections.
-> 2. **Server-side deletion.** The in-app "Delete my data" button deletes only local data. Add a server-side deletion path (or keep the email process) and set the retention period you will actually use, for example the length required by your tax authority.
-> 3. **Stripe and suppliers.** Confirm the processor, the supplier list and each supplier's data-processing terms. Brands Gateway and Nokin Style integration details are not documented in the repository (`docs/assumptions.md`).
-> 4. **Product images.** Images are hot-linked from the supplier's image host. Confirm that is allowed, and decide whether you declare this in the Apple "App Privacy" answers (see `docs/privacy.md`).
-> 5. **App Store and Google Play labels.** Once orders are live, declare *Contact info*, *Purchases* and any other data collected as linked to the user and used for App Functionality, not for tracking. Decide where the body measurements belong (they stay on the device, so they are likely not "collected").
-> 6. **Age.** The draft store listing says 4+. A shopping app that takes card payments usually needs an older age rating; check this against the questionnaire.
-> 7. **Hosting.** Apple and Google both require a live, publicly accessible URL for this policy at submission time. A free option is GitHub Pages or any static host. Paste the URL here, into App Store Connect, and into `privacyPolicyURL` in `docs/veralux_ad_copy.json`.
+* **Email:** abraham_doe@vynues.com
