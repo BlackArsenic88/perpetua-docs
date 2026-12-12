@@ -77,7 +77,7 @@ Parcels may cross a customs border, for example from the European Union to the U
 
 Unless the checkout shows that they are included, **customs duties, import taxes and courier handling fees are not part of your total**. You pay them to the courier or customs authority when asked. We cannot predict the amount. Your customs office can tell you what applies.
 
-If you refuse a parcel because of these charges, see Section 12 of our [Refund and Return Policy](veralux_refund_policy.md).
+If you refuse a parcel because of these charges, see Section 12 of our [Refund and Return Policy](veralux_return_policy.md).
 
 ---
 
@@ -89,7 +89,7 @@ Please check your name, address, phone number and email before you pay. The cour
 
 ## 8. If You Are Not Home
 
-The courier usually tries **two or three times**, or leaves the parcel at a collection point with a notice telling you where. Please follow the notice promptly. An uncollected parcel returns to the warehouse, and a **€45 return fee** and the delivery charge may be deducted from your refund, as described in the [Refund and Return Policy](veralux_refund_policy.md).
+The courier usually tries **two or three times**, or leaves the parcel at a collection point with a notice telling you where. Please follow the notice promptly. An uncollected parcel returns to the warehouse, and a **€45 return fee** and the delivery charge may be deducted from your refund, as described in the [Refund and Return Policy](veralux_return_policy.md).
 
 ---
 
@@ -97,7 +97,7 @@ The courier usually tries **two or three times**, or leaves the parcel at a coll
 
 * **Marked delivered but not received:** check with neighbours, your household, reception or safe places, then email us within **14 days** of the delivery date shown. We open an investigation with the courier.
 * **Tracking has stopped:** email us if there has been no update for 5 business days.
-* **Damaged on arrival:** keep the packaging, photograph the parcel and the piece, and follow Section 5 of the [Refund and Return Policy](veralux_refund_policy.md).
+* **Damaged on arrival:** keep the packaging, photograph the parcel and the piece, and follow Section 5 of the [Refund and Return Policy](veralux_return_policy.md).
 
 Goods are our responsibility until you, or someone you named, receive them. If a parcel is confirmed lost, we refund it in full, including delivery.
 
