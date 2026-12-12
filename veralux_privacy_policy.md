@@ -1,26 +1,28 @@
-
 # Privacy Policy for Veralux
 
 **Effective Date:** October 3, 2026
-**Last Updated:** December 9, 2026
+**Last Updated:** December 11, 2026
 
 This Privacy Policy explains how the developer of Veralux ("we," "us," or "our") handles information when you download, install, or use our mobile application, **Veralux** (the "Application" or "App").
 
 Please read this Privacy Policy carefully. By installing or using Veralux, you agree to the terms of this policy. If you do not agree with these terms, please do not install or use the Application.
 
-**The short version:** Veralux has no accounts, no ads, no analytics, and no tracking. Your body measurements and style preferences stay on your device, **unless you allow Julia, our AI stylist**, who needs them to answer you. Your contact and delivery details are shared when you place an order, with the companies that need them to take payment and deliver it.
+**The short version:** You do not need an account to use Veralux; one is optional. There are no ads and no tracking. The App sends anonymous crash reports, and, only if you say yes, anonymous usage counts and notifications; each can be turned off in Settings. Your body measurements and style preferences stay on your device, **unless you allow Julia, our AI stylist**, who needs them to answer you. Your contact and delivery details are shared when you place an order, with the companies that need them to take payment and deliver it.
 
 ---
 
 ## 1. Information We Collect
 
-Veralux builds your capsule wardrobe on your device. It has no user accounts, no analytics, no crash-reporting service, no advertising, and no third-party tracking or attribution software development kits (SDKs). The App does not read your contacts, photos, microphone or location, and does not send you push notifications. The camera is used only if you choose to scan a payment card.
+Veralux builds your capsule wardrobe on your device. An account is optional. There is no advertising, and no third-party tracking or attribution software development kits (SDKs). The one SDK it includes is a crash-reporting service, described below. Optional usage analytics, if you allow them, use no SDK. The App does not read your contacts, photos, microphone or location, and sends you push notifications only if you turn them on. The camera is used only if you choose to scan a payment card.
 
 ### A. Information We Do NOT Collect
 
 * **Advertising or Tracking Identifiers:** We do not collect your device's advertising identifier (IDFA or Android advertising ID), and we do not track you across other apps or websites. The App does not show Apple's App Tracking Transparency prompt because it does not track.
 * **Location Data:** We do not access or collect location data of any kind.
-* **Usage Analytics or Diagnostics:** We do not collect analytics, crash reports, or performance telemetry. Timing information the App records for development is written only to a local log on your device and is not transmitted.
+* **Usage Analytics (only if you allow it):** The first time you use the App you may be asked whether to share anonymous usage. If you say no, or never answer, nothing is sent. If you say yes, the App sends counts of steps such as finishing an onboarding step, building a capsule, viewing a piece, adding to the cart, starting or completing checkout, opening Julia, searching (the fact of a search, never your words), filtering and sharing, to **PostHog** (EU region), with a random identifier created when you say yes. It carries no name, email, address, measurements, order or payment details, and no location (IP-based location is switched off). Turn it off any time in **Settings**; the identifier is then deleted from your device. Timing information the App records for development is written only to a local log on your device and is not transmitted.
+* **Crash Reports:** If the App crashes or hits an unexpected error, it sends a report to **Sentry**, our crash-reporting provider: the error message and stack trace, the screen name, the App version, your device model and operating system version. No user identifier is attached. Before sending, the App removes anything that looks like an email address, phone number, card number, token or address, and it attaches no name, account, measurements, order details, screenshots or location. Reports are kept for no more than 90 days. You can turn this off at any time in **Settings → Privacy**; nothing is then sent.
+* **Optional Account (only if you create one):** You can create one with your email address and a password, sign in with an emailed code, or use Sign in with Apple. We then hold your email address (Apple may give us a private relay address), an Apple identifier if you used Apple, your password only as a salted hash that cannot be read back, the version and time of the Terms you accepted, a count of failed sign-ins to block guessing, and, only when you press **Back up now**, a copy of your measurements, style choices and saved pieces. If you press **Attach my orders**, we link orders you placed to your account so you can export them. Sign-in codes are stored only as a hash and expire after 10 minutes; session tokens are stored only as a hash. You can **export** everything held for your account, and **delete** the account in **Profile → Account**, which deletes the account, the backup, saved-piece watches and notification devices. Orders already placed are kept as described in Section 6.
+* **Notifications (only if you turn them on):** In **Settings** you can allow notifications about your orders (shipped, delivered), saved pieces that are back in stock in your size or cheaper, and a reminder about a capsule you built. If you allow them, your phone's push token (and the saved pieces and orders you chose to be told about) is sent to our server and delivered through **Expo's** push service, with Apple's or Google's notification services. Notification text contains no name, address or order number. Turn them off any time in Settings; the token is then deleted from our server.
 * **Microphone, Photos or Contacts:** The App does not request access to any of these.
 * **Camera:** The App may ask for the camera only when you choose to scan a payment card. We do not take or keep photos.
 
@@ -70,7 +72,35 @@ You can turn Julia off at any time in **Profile → Julia**.
 
 If you apply a referral code, our server records the code, when it was used, a one-way hash of the email address on your order, and the order number and amounts, including any refund or dispute. This is used to pay the person who shared the code. They may see the order number and amounts, but not your name, email or address.
 
-### F. Server Logs
+### F. Talking to a Client Advisor
+
+If you message a Veralux client advisor or book a video appointment, our server keeps your name, email address, the topic and message you wrote, the basket value if you came from the cart, and the appointment time. We use it only to reply and to hold the appointment, and delete it after 12 months. If you use **Contact Us**, we keep your name, email address, topic, message, your confirmation number and, if you give them, your satisfaction and recommendation ratings. We use them to reply and to improve the service, and delete them after 12 months. If you choose WhatsApp instead, your message goes through WhatsApp under its own privacy policy and is not stored by the App.
+
+If you ask for a monogram, a made-to-order piece or a repair, we keep your name, email, the piece (if any) and what you wrote for 12 months, and we pass the details of the request, but not your email address, to the partner atelier we ask for a quote. Nothing is made or charged until you agree in writing.
+
+### G. Gift Notes, Promo Codes and Gift Cards
+
+If you send an order as a gift, we keep your gift message and the "from" name with the order and email you a receipt without prices. If you use a promo code or a gift card, we record the code you used and the amount it took off the order. Gift card codes are stored only as one-way hashes. Your order record shows the discount, so a return refunds the amount you actually paid, and any part paid with a gift card goes back onto the card.
+
+If you **buy a gift card**, our server keeps the amount, currency, your name and email address, and, for a gift, the recipient's name and email address and your message. We use them to take payment, email the card and the receipt, prevent fraud and help with problems. The recipient's name, email and your message are deleted after 12 months; the record of the sale is kept as long as the law requires. The cards you bought are also listed on your device, in secure storage. If you add a card to **Apple Wallet** or **Google Wallet**, its code, amount and balance go to Apple or Google to create the pass, under their own privacy policies.
+
+### H. Fit Answers
+
+If you tell us how a piece fit, or return it as too small or too large, we record the piece, the size and your answer, with nothing that identifies you, and show the totals to other customers once enough people have answered.
+
+### I. Address Suggestions
+
+If the App offers address suggestions, the part of the address you have typed (and the country) is sent through our server to our address-suggestion provider, **Geoapify**, to find matches. We do not keep or log what you type. The suggestions are only a convenience: check them before you continue.
+
+### J. Membership
+
+If you create an account, we work out your membership tier from the orders you attach to it, less what you return. This is calculated when you open Membership or check out, and is not stored as a separate record or shared. A limited release may be open to some tiers before others, so at checkout our server checks your tier.
+
+### K. Order Status on Your Lock Screen and Widget
+
+If you leave it on in Settings, the App shows an order that is on its way (the order number and a stage such as "On its way") as a Live Activity on your Lock Screen and in a Home Screen widget. Anyone who can see your Lock Screen can see it. It is held by iOS on your phone and is not sent to us. Turn it off in Settings.
+
+### L. Server Logs
 
 Like most online services, our server records technical details of requests, such as IP address, time and the page or function requested, to keep the service running and secure.
 
@@ -99,7 +129,14 @@ We share information only with the companies that need it to run the features yo
 
 * **Our dropshipping platform, Shopwoo, and the fashion wholesale suppliers on it** (such as **Brands Gateway**) receive your order lines, delivery address, phone number and email address so they can pack and ship your items. Some suppliers ship from the European Union and the United States, so your information may be transferred across borders.
 * **Shipping carriers** used by the suppliers (for example DHL, FedEx and UPS) receive your delivery details to deliver the parcel.
-* **Stripe**, our payment processor, receives your payment details and billing information, and handles them under its own privacy policy.
+* **Stripe**, our payment processor, receives your payment details and billing information, and handles them under its own privacy policy. We also use **Stripe Tax**, which receives your delivery address and the order amounts to calculate the sales tax or VAT. Stripe sends you a receipt for your payment.
+* **Sentry**, our crash-reporting provider, receives the crash reports described in Section 1, unless you turn them off.
+* **Klarna**, if you choose to pay with Klarna through Stripe, receives your name, address, email and the order amount to decide on and run the payment, under its own privacy policy.
+* **Geoapify** receives address text as described in Section 1(I), only while you type an address.
+* **Partner ateliers**, for a monogram, made-to-order piece or repair you ask for, receive the details of the request (not your email address) so they can quote.
+* **Resend**, our email provider, receives your email address, name and order summary so it can send your order confirmation, shipping and delivery notices, and return instructions, and, if you create an account, your sign-in codes. It also delivers gift cards to the people you send them to, and replies to Contact Us messages.
+* **Expo, Apple and Google** deliver notifications if you turn them on (push token and the notification text); **Apple** verifies Sign in with Apple if you use it.
+* **PostHog (EU)** receives anonymous usage counts only if you allow them.
 * **Anthropic**, our AI provider, receives what is listed in Section 1(D), only if you allow Julia.
 * **Railway**, our hosting provider, runs our server and database.
 * **Apple or Google** process Apple Pay or Google Pay payments if you choose them.
@@ -128,6 +165,9 @@ Veralux is not directed to children. Purchases require you to be at least 18 yea
 
 * **On your device:** Your measurements, preferences, capsule, cart, order history, likes, saves, comments, referral code, Julia chat and notes, saved payment method and saved delivery details stay on your device until you delete them. Go to **Profile → Settings → Delete my data** to erase them from the device and reset the App. Deleting the App also removes its stored data, per standard iOS and Android behavior. Cached product images are removed when the App is deleted or your device clears the cache.
 * **Order records we hold:** We keep order, delivery, payment-reference and return records for as long as needed to deliver your order, handle returns, refunds and complaints, and meet tax, accounting and legal requirements. After that we delete or anonymise them.
+* **Account and notifications:** If you created an account, it and what you backed up stay until you delete the account in **Profile → Account** ("Delete my data" on the device does not delete it). A notification device is deleted when you turn notifications off, or when the push service reports it no longer exists.
+* **Client advisor requests, appointments, partner enquiries and Contact Us messages:** deleted after 12 months.
+* **Gift cards:** recipient details and messages are deleted after 12 months; sale and balance records are kept for as long as the card has a balance and the law requires.
 * **Julia and referrals:** Julia's daily usage counts and referral records are kept for as long as needed to prevent abuse and to pay and account for commission.
 * **Requesting deletion of order records:** Email us at the address in Section 10 and we will delete the order information we hold about you, except what we are required by law to keep. The in-app "Delete my data" button cannot remove these server-side records on its own.
 

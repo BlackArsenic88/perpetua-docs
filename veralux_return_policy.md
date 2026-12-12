@@ -1,7 +1,7 @@
 # Return Policy for Veralux
 
 **Effective Date:** December 9, 2026
-**Last Updated:** December 9, 2026
+**Last Updated:** December 11, 2026  
 
 This policy covers returns, refunds, exchanges and cancellations for goods bought through **Veralux** (the "App"), operated by Abraham Doe ("we," "us," or "our"). Veralux pieces are shipped by our supplier partners from their own warehouses.
 
@@ -133,7 +133,13 @@ When you choose **Too small** or **Too large**, the App notes it on your device 
 
 ---
 
-## 14. Contact Us
+## 14. Gift Cards
+
+Gift cards are not returnable or refundable, except where the law gives you that right (for example, an unused card within 14 days in the European Union and the United Kingdom). If you return a piece you paid for with a gift card, that part of the refund goes back onto the card. See the gift card section of the [Terms of Use](veralux_terms_of_use.md).
+
+---
+
+## 15. Contact Us
 
 Email: abraham_doe@vynues.com Please include your order number.
 

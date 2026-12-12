@@ -1,7 +1,7 @@
 # Terms of Use for Veralux
 
 **Effective Date:** October 3, 2026
-**Last Updated:** December 9, 2026
+**Last Updated:** December 11, 2026
 
 Please read these Terms of Use ("Terms") carefully before downloading, installing, or using **Veralux** (the "Application" or "App"), developed by Abraham Doe ("us," "we," or "our").
 
@@ -65,7 +65,7 @@ The capsule is a recommendation. You decide what to buy.
 
 ## 6. Returns, Refunds and Fit Feedback
 
-Our [Refund and Return Policy](veralux_refund_policy.md) forms part of these Terms. In summary:
+Our [Refund and Return Policy](veralux_return_policy.md) forms part of these Terms. In summary:
 
 * **Window.** You have **14 days from delivery**. In the United States the piece must be requested and sent within that time. In the European Union and the United Kingdom you have 14 days to tell us and a further 14 days to send it back.
 * **How.** Request the return from the order in **Profile → Transaction History**, or email us, and wait for our instructions before sending anything.
@@ -76,7 +76,28 @@ Our [Refund and Return Policy](veralux_refund_policy.md) forms part of these Ter
 
 ---
 
-## 7. Intellectual Property Rights
+## 7. Gift Cards
+
+These terms apply to Veralux gift cards bought in the App. By buying, receiving or using one, you accept them.
+
+* **Issuer and use.** A Veralux gift card is issued by us. It can be used only to buy pieces from Veralux, through the App, in the currency it was bought in (U.S. dollars or euros). It is not a credit, debit or prepaid bank card, a bank account or a deposit, and it earns no interest.
+* **Buying.** You must be at least 18, or the age of majority where you live. Each card can be for any amount from 10 to 999,999.99. We may limit, hold, refuse or cancel a purchase, or ask you to confirm who you are, to prevent fraud or money laundering or to meet a legal requirement. Your bank, card issuer or payment service may apply its own limits. A gift card cannot be bought with another gift card.
+* **Delivery.** The code is shown in the App and emailed to you, or to the recipient you name if it is a gift. Give the recipient's correct email address and make sure you have their permission to share it. The card is delivered when the email is sent or the code is shown to you, whichever comes first.
+* **Using it.** Enter the code at checkout. It pays for all or part of an order, including tax and delivery. What you do not spend stays on the card. If the order costs more than the balance, or a small minimum amount must be charged, you pay the difference by another accepted method. You can check the balance in the App.
+* **No expiry, no fees.** Cards bought in the App do not expire, and we charge no activation, service or inactivity fees.
+* **No cash, no reload, no resale.** A card cannot be exchanged for cash, topped up, or sold or traded, except where the law requires us to pay out a balance.
+* **Returns and cancellations.** If an order paid with a gift card is cancelled or returned, the part paid with the card goes back onto the card.
+* **Refunds of the card.** Gift card purchases are final and not refundable, except where the law gives you that right. If you live in the European Union or the United Kingdom, you may cancel a card that has not been used at all within 14 days of buying it, for a full refund to your original payment method: email us.
+* **Keep the code safe.** Treat it like cash. Anyone who has the code can spend it. To the extent the law allows, we do not replace a lost or stolen card or refund a balance spent without your permission. Tell us at once if you think a code has been misused. Veralux will never ask you to pay a bill, tax, fine or fee with a gift card: anyone who does is running a scam.
+* **Fraud and reversed payments.** If the payment for a card is refunded, charged back or found to be unauthorised, or we reasonably believe a card was obtained or used fraudulently, we may stop the card, cancel orders paid with it and recover any loss.
+* **Wallet passes.** You can add a card to Apple Wallet or Google Wallet. The pass shows the balance at the time it was added; the balance in our records, shown in the App, is the one that counts. Apple and Google are not the issuer and are not responsible for the card.
+* **Changes and liability.** We may change these gift card terms for legal, security or operational reasons. A change will not reduce the balance of a card you already hold or make it expire. Our liability for a gift card is limited to its unused balance, except where the law does not allow that limit.
+
+Nothing in this section limits rights you have under gift card or consumer law where you live, and where that law differs from this section, the law applies.
+
+---
+
+## 8. Intellectual Property Rights
 
 The Application's software, design, user interface, capsule templates, the solver and the specific compilation and presentation of its capsules are the property of the developer and are protected by copyright and other intellectual property laws.
 
@@ -88,13 +109,13 @@ The Application's software, design, user interface, capsule templates, the solve
 
 ---
 
-## 8. Your Content
+## 9. Your Content
 
 Your measurements, preferences, notes and delivery details are created by you and stored on your device. Some of them are sent elsewhere when you order or use Julia (see the [Privacy Policy](veralux_privacy_policy.md)). You retain all rights to them. You give us only the limited right to use your order and delivery details to process and deliver your order, as the Privacy Policy describes.
 
 ---
 
-## 9. Not Professional Advice, Julia and Referral Codes
+## 10. Not Professional Advice, Julia and Referral Codes
 
 Veralux offers general style suggestions based on the information you provide. It does not give medical, tailoring, financial or other professional advice. Budgets and totals are tools to help you plan and are not financial advice.
 
@@ -104,13 +125,13 @@ Veralux offers general style suggestions based on the information you provide. I
 
 ---
 
-## 10. Third-Party Links & Services
+## 11. Third-Party Links & Services
 
 The Home tab opens the websites of fashion houses in an in-app browser. These sites are run by others. We do not control or endorse their content, products, prices or privacy practices, and we are not responsible for them. Your use of any third-party site is at your own risk and subject to that site's terms. The App also relies on payment, supplier and shipping services described in the [Privacy Policy](veralux_privacy_policy.md).
 
 ---
 
-## 11. Disclaimer of Warranties
+## 12. Disclaimer of Warranties
 
 THE APPLICATION IS PROVIDED ON AN **"AS IS"** AND **"AS AVAILABLE"** BASIS, WITHOUT WARRANTIES OF ANY KIND, EITHER EXPRESS OR IMPLIED. TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, WE DISCLAIM ALL WARRANTIES, INCLUDING BUT NOT LIMITED TO:
 
@@ -123,13 +144,13 @@ Nothing in these Terms limits the rights you have under consumer law for goods t
 
 ---
 
-## 12. Limitation of Liability
+## 13. Limitation of Liability
 
 TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL WE, OUR AFFILIATES, OR OUR AGENTS BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, INCLUDING WITHOUT LIMITATION LOSS OF DATA OR LOSS OF USE, RESULTING FROM YOUR ACCESS TO OR USE OF, OR INABILITY TO ACCESS OR USE, THE APPLICATION, HOWEVER CAUSED, REGARDLESS OF THE THEORY OF LIABILITY. OUR TOTAL LIABILITY TO YOU FOR ANY CLAIM RELATING TO AN ORDER WILL NOT EXCEED THE AMOUNT YOU PAID FOR THAT ORDER. NOTHING IN THESE TERMS EXCLUDES LIABILITY THAT CANNOT BE EXCLUDED BY LAW, INCLUDING FOR DEATH OR PERSONAL INJURY CAUSED BY NEGLIGENCE OR FOR FRAUD. SOME JURISDICTIONS DO NOT ALLOW THE LIMITATION OF INCIDENTAL OR CONSEQUENTIAL DAMAGES, SO THIS LIMITATION MAY NOT APPLY TO YOU.
 
 ---
 
-## 13. Apple App Store and Google Play Terms
+## 14. Apple App Store and Google Play Terms
 
 If you download Veralux from the Apple App Store, you acknowledge and agree that:
 
@@ -144,25 +165,25 @@ If you download Veralux from Google Play, these Terms are between you and us, no
 
 ---
 
-## 14. Governing Law & Dispute Resolution
+## 15. Governing Law & Dispute Resolution
 
 These Terms are governed by the laws of the jurisdiction in which the developer resides, without regard to conflict-of-law principles, except where applicable consumer-protection law requires otherwise. Any dispute arising from these Terms or the Application will be resolved in a court of competent jurisdiction in that location, or through binding arbitration where permitted. If you are a consumer in the European Union or the United Kingdom, you keep the benefit of the mandatory consumer-protection laws of the country where you live and may bring a claim in the courts there.
 
 ---
 
-## 15. Termination
+## 16. Termination
 
-We may terminate or suspend your license to use the Application at any time if you breach these Terms. Since the Application requires no account and keeps your profile on your device, termination has no effect beyond your license to use the App and your ability to place new orders; orders already placed will be completed or refunded, and any locally stored data remains yours to delete at any time under **Profile → Settings → Delete my data**.
+We may terminate or suspend your license to use the Application at any time if you breach these Terms. Termination affects your license to use the App and your ability to place new orders; orders already placed will be completed or refunded, the unused balance of a gift card bought in good faith remains yours, and any locally stored data remains yours to delete at any time under **Profile → Settings → Delete my data**.
 
 ---
 
-## 16. Changes to These Terms
+## 17. Changes to These Terms
 
 We may modify these Terms from time to time. We will note material changes by updating the "Last Updated" date above. Continued use of the Application after changes take effect constitutes acceptance of the revised Terms. Changes do not affect orders you have already placed.
 
 ---
 
-## 17. Contact Us
+## 18. Contact Us
 
 If you have any questions about these Terms, please contact us:
 
