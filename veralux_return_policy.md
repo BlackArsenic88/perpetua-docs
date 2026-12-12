@@ -1,7 +1,7 @@
 # Return Policy for Veralux
 
 **Effective Date:** December 9, 2026
-**Last Updated:** December 11, 2026  
+**Last Updated:** December 12, 2026  
 
 This policy covers returns, refunds, exchanges and cancellations for goods bought through **Veralux** (the "App"), operated by Abraham Doe ("we," "us," or "our"). Veralux pieces are shipped by our supplier partners from their own warehouses.
 
@@ -37,7 +37,7 @@ If a piece comes back damaged or used beyond what is needed to check its size an
 3. We email the next steps to the address on your order, including the return address.
 4. Send the piece to the address in that email, and reply with the courier's name and tracking number.
 
-You can also email us at abrahamdoe@gmail.com with your order number. If the App does not yet show your parcel as delivered, use email so that your 14 days are not lost.
+You can also email us at abraham_doe@vynues.com with your order number. If the App does not yet show your parcel as delivered, use email so that your 14 days are not lost.
 
 **Do not send a return before you receive our instructions.** Pieces come from different warehouses, each with its own address. A parcel sent to the wrong one may cost extra to forward, and may be refused.
 
@@ -57,7 +57,7 @@ If you live in the European Union or the United Kingdom and send a return anothe
 
 ## 5. Damaged, Faulty or Wrong Items
 
-If a piece arrives damaged or faulty, or is not what you ordered, tell us **within 14 days of delivery**. Email abrahamdoe@gmail.com with:
+If a piece arrives damaged or faulty, or is not what you ordered, tell us **within 14 days of delivery**. Email abraham_doe@vynues.com with:
 
 * your order number;
 * a description of the problem;
@@ -89,9 +89,9 @@ We do not swap items directly. To change a size or colour, place a new order for
 
 You have the right to cancel your contract within **14 days** without giving a reason. The period ends 14 days after the day on which you, or someone you name (not the carrier), receive the goods, or the last of the goods if one order is delivered in parts.
 
-To cancel, tell us clearly before the period ends, using the App or by emailing abrahamdoe@gmail.com. You may use this wording, but you do not have to:
+To cancel, tell us clearly before the period ends, using the App or by emailing abraham_doe@vynues.com. You may use this wording, but you do not have to:
 
-> To Abraham Doe (Veralux), abrahamdoe@gmail.com: I give notice that I cancel my contract for the sale of the following goods: [pieces], ordered on [date] / received on [date]. Order number: [number]. Name: [name]. Address: [address]. Date: [date].
+> To Abraham Doe (Veralux), abraham_doe@vynues.com: I give notice that I cancel my contract for the sale of the following goods: [pieces], ordered on [date] / received on [date]. Order number: [number]. Name: [name]. Address: [address]. Date: [date].
 
 Send the goods back within 14 days of telling us. You bear the direct cost of returning them. We refund all payments received for the cancelled goods, including standard delivery (not the extra cost of Express), without undue delay and within 14 days of your notice. We may wait until we have received the goods, or you have shown that you sent them.
 
@@ -111,7 +111,7 @@ Unless they are faulty or the law says otherwise, we cannot accept returns of:
 
 ## 10. Cancelling an Order Before It Ships
 
-The App has no cancel button. Email abrahamdoe@gmail.com as soon as possible with your order number. If the supplier has not yet been paid for the piece, we cancel it and refund you in full. Once it has been released for shipping it cannot be cancelled, and you can return it after delivery under this policy.
+The App has no cancel button. Email abraham_doe@vynues.com as soon as possible with your order number. If the supplier has not yet been paid for the piece, we cancel it and refund you in full. Once it has been released for shipping it cannot be cancelled, and you can return it after delivery under this policy.
 
 ---
 

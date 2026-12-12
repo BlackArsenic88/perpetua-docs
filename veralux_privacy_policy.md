@@ -1,7 +1,7 @@
 # Privacy Policy for Veralux
 
 **Effective Date:** October 3, 2026
-**Last Updated:** December 11, 2026
+**Last Updated:** December 12, 2026
 
 This Privacy Policy explains how the developer of Veralux ("we," "us," or "our") handles information when you download, install, or use our mobile application, **Veralux** (the "Application" or "App").
 
@@ -164,7 +164,7 @@ Veralux is not directed to children. Purchases require you to be at least 18 yea
 ## 6. Data Retention and Deletion
 
 * **On your device:** Your measurements, preferences, capsule, cart, order history, likes, saves, comments, referral code, Julia chat and notes, saved payment method and saved delivery details stay on your device until you delete them. Go to **Profile → Settings → Delete my data** to erase them from the device and reset the App. Deleting the App also removes its stored data, per standard iOS and Android behavior. Cached product images are removed when the App is deleted or your device clears the cache.
-* **Order records we hold:** We keep order, delivery, payment-reference and return records for as long as needed to deliver your order, handle returns, refunds and complaints, and meet tax, accounting and legal requirements. After that we delete or anonymise them.
+* **Order records we hold:** We keep order, delivery, payment-reference and return records for **7 years** from the date of the order, so that we can deliver it, handle returns, refunds and complaints, and meet tax, accounting and legal requirements. After that we anonymise them: your name, street address, email and phone number are removed, and the country, items and amounts are kept.
 * **Account and notifications:** If you created an account, it and what you backed up stay until you delete the account in **Profile → Account** ("Delete my data" on the device does not delete it). A notification device is deleted when you turn notifications off, or when the push service reports it no longer exists.
 * **Client advisor requests, appointments, partner enquiries and Contact Us messages:** deleted after 12 months.
 * **Gift cards:** recipient details and messages are deleted after 12 months; sale and balance records are kept for as long as the card has a balance and the law requires.
