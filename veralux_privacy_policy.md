@@ -1,19 +1,19 @@
 # Privacy Policy for Veralux
 
 **Effective Date:** October 3, 2026
-**Last Updated:** December 13, 2026
+**Last Updated:** December 17, 2026
 
-This Privacy Policy explains how the developer of Veralux ("we," "us," or "our") handles information when you download, install, or use our mobile application, **Veralux** (the "Application" or "App").
+This Privacy Policy explains how the developer of Veralux ("we," "us," or "our") handles information when you download, install, or use our mobile application, **Veralux** (the "Application" or "App"), or buy from our website, theveraluxgroup.com (Section 1(N)).
 
 Please read this Privacy Policy carefully. By installing or using Veralux, you agree to the terms of this policy. If you do not agree with these terms, please do not install or use the Application.
 
-**The short version:** You do not need an account to use Veralux; one is optional. There are no ads and no tracking. The App sends anonymous crash reports, and, only if you say yes, anonymous usage counts and notifications; each can be turned off in Settings. Your body measurements and style preferences stay on your device, **unless you create an account** (then they sync to it so they follow you to another phone) **or you allow Julia, our AI stylist**, who needs them to answer you. Your contact and delivery details are shared when you place an order, with the companies that need them to take payment and deliver it.
+**The short version:** You do not need an account to use Veralux; one is optional. There are no ads in the App and no tracking, except that if you ask for our emails and confirm your address, we count which links in them you click. The App sends anonymous crash reports, and, only if you say yes, anonymous usage counts and notifications; each can be turned off in Settings. Your body measurements and style preferences stay on your device, **unless you create an account** (then they sync to it so they follow you to another phone) **or you allow Julia, our AI stylist**, who needs them to answer you. Your contact and delivery details are shared when you place an order, with the companies that need them to take payment and deliver it.
 
 ---
 
 ## 1. Information We Collect
 
-Veralux builds your capsule wardrobe on your device. An account is optional. There is no advertising, and no third-party tracking or attribution software development kits (SDKs). The one SDK it includes is a crash-reporting service, described below. Optional usage analytics, if you allow them, use no SDK. The App does not read your contacts, photos, microphone or location, and sends you push notifications only if you turn them on. The camera is used only if you choose to scan a payment card.
+Veralux builds your capsule wardrobe on your device. An account is optional. There is no advertising in the App, and no third-party tracking or attribution software development kits (SDKs). Emails you ask us to send are the one exception to "no tracking": we count whether you click their links (Section 1(M)). The one SDK it includes is a crash-reporting service, described below. Optional usage analytics, if you allow them, use no SDK. The App does not read your contacts, photos, microphone or location, and sends you push notifications only if you turn them on. The camera is used only if you choose to scan a payment card.
 
 ### A. Information We Do NOT Collect
 
@@ -107,6 +107,29 @@ Like most online services, our server records technical details of requests, suc
 
 ---
 
+### M. Website Invite List and Marketing Emails
+
+**What you give us.** If you ask for an invite on our website, we store the email address you type, your country (the United States, the United Kingdom or a member state of the European Union), which phone you told us you have (iPhone, Android or both), where on the site you signed up, the date, and the version of the wording you agreed to beside the tick box. The tick box is never ticked for you.
+
+**Confirming.** We then send one email asking you to confirm your address. Until you press its button we send nothing else, and an address that is not confirmed within 30 days is deleted.
+
+**What we send once you confirm.** We use your address to email you when the App is available for your phone and to send you news about Veralux. If you have an iPhone, this includes a short series of about six emails over two weeks about building a capsule wardrobe, followed by up to three check-in emails and then an occasional newsletter. If you told us you have Android only, we send one welcome email and then the occasional newsletter and the announcement that Veralux is available on Android. These emails promote Veralux; they are not order emails, and they are sent only to people who asked for them.
+
+**What we record.** We record which of these emails we sent you, whether you clicked a link in them (our email provider, Resend, counts the clicks; we do not count whether you opened an email), whether you then placed an order and its amount, and the choices you make on the email preferences page. Your first name, if you give it, is used only to greet you. We do not combine this with what is on your device or with Julia, and we do not use it to decide what we show you in the App.
+
+**Your choices.** Every email has links to **Email preferences** and **Unsubscribe**. On the preferences page you can choose only an occasional note, pause the emails for 90 days, unsubscribe from all marketing emails, or unsubscribe and have your details deleted. Unsubscribing does not stop order, delivery, return or sign-in emails, which are not marketing. If you unsubscribe or ask for deletion, we keep a one-way scrambled form (hash) of your address, from which the address cannot be read back, so that we never email you again.
+
+**Where it is kept and for how long.** It is kept on our server (Railway, in the United States) and sent through Resend, which also sends our order emails. It is not shared with anyone else. We delete a contact one year after their emails ended (because you ordered, replied, did not respond to our check-ins, or unsubscribed). While you remain on the newsletter list we keep your details until you unsubscribe or ask us to delete them, which you can do at any time on the preferences page or by writing to the address in Section 10. The website sets no cookies and uses no analytics.
+
+### N. Buying on Our Website
+
+You can buy pieces on our website as well as in the App.
+
+* **Your cart.** "Add to cart" saves the pieces and sizes you chose in your browser's local storage, on your device. It is not a cookie, it is not sent to us, and it holds no personal details. It stays until you remove the pieces, buy them or clear your browser's data.
+* **What we receive.** Nothing about your cart reaches us until you press "Continue to payment". Then we receive your email address, name, delivery address and phone number, and the pieces and sizes you chose. We do not save these in your browser. We handle them as we handle an App order (Sections 1(C), 3 and 6). A checkout that you start but do not pay for is deleted from our server within two days.
+* **Payment.** You pay on a page hosted by Stripe, not on our website. Your card details, or Apple Pay or Google Pay, go directly to Stripe and we never see or store the card number. We pass Stripe your email address, delivery address and the order amounts so that it can show you what you are paying and send you a receipt. Stripe may use cookies and its own fraud checks on that page, under its own privacy policy.
+* **No tracking.** Our website sets no cookies and has no analytics or advertising. The only script on it is our own, and it talks only to our server (Railway, in the United States).
+
 ## 2. How We Use Information
 
 We use the information in Section 1 only to:
@@ -120,7 +143,7 @@ We use the information in Section 1 only to:
 * Pay referral commission, if you applied a code.
 * Keep the service secure, meet our legal, tax and accounting obligations, and prevent fraud.
 
-We do not sell your information, we do not use it for advertising, and we do not use it to profile you.
+We do not sell your information, we do not use it for advertising, and we do not use it to profile you. The one exception is the emails you ask for in Section 1(M): they promote Veralux and use your country, your phone and whether you click their links to decide which email to send and when.
 
 ---
 
@@ -130,12 +153,12 @@ We share information only with the companies that need it to run the features yo
 
 * **Our dropshipping platform, Shopwoo, and the fashion wholesale suppliers on it** (such as **Brands Gateway**) receive your order lines, delivery address, phone number and email address so they can pack and ship your items. Some suppliers ship from the European Union and the United States, so your information may be transferred across borders.
 * **Shipping carriers** used by the suppliers (for example DHL, FedEx and UPS) receive your delivery details to deliver the parcel.
-* **Stripe**, our payment processor, receives your payment details and billing information, and handles them under its own privacy policy. We also use **Stripe Tax**, which receives your delivery address and the order amounts to calculate the sales tax or VAT. Stripe sends you a receipt for your payment.
+* **Stripe**, our payment processor, receives your payment details and billing information, and handles them under its own privacy policy. When you buy on our website, Stripe also hosts the payment page and receives your email address and delivery address with the order. We also use **Stripe Tax**, which receives your delivery address and the order amounts to calculate the sales tax or VAT. Stripe sends you a receipt for your payment.
 * **Sentry**, our crash-reporting provider, receives the crash reports described in Section 1, unless you turn them off.
 * **Klarna**, if you choose to pay with Klarna through Stripe, receives your name, address, email and the order amount to decide on and run the payment, under its own privacy policy.
 * **Geoapify** receives address text as described in Section 1(I), only while you type an address.
 * **Partner ateliers**, for a monogram, made-to-order piece or repair you ask for, receive the details of the request (not your email address) so they can quote.
-* **Resend**, our email provider, receives your email address, name and order summary so it can send your order confirmation, shipping and delivery notices, and return instructions, and, if you create an account, your sign-in codes. It also delivers gift cards to the people you send them to, and replies to Contact Us messages.
+* **Resend**, our email provider, receives your email address, name and order summary so it can send your order confirmation, shipping and delivery notices, and return instructions, and, if you create an account, your sign-in codes. If you ask for our emails and confirm your address, it also sends you those emails from a separate sending address and counts the clicks on their links. It also delivers gift cards to the people you send them to, and replies to Contact Us messages.
 * **Expo, Apple and Google** deliver notifications if you turn them on (push token and the notification text); **Apple** verifies Sign in with Apple if you use it.
 * **PostHog (US)** receives anonymous usage counts only if you allow them, and the sales statistics described in Section 1(A).
 * **Anthropic**, our AI provider, receives what is listed in Section 1(D), only if you allow Julia.
@@ -171,6 +194,8 @@ Veralux is not directed to children. Purchases require you to be at least 18 yea
 * **Gift cards:** recipient details and messages are deleted after 12 months; sale and balance records are kept for as long as the card has a balance and the law requires.
 * **Julia and referrals:** Julia's daily usage counts and referral records are kept for as long as needed to prevent abuse and to pay and account for commission.
 * **Requesting deletion of order records:** Email us at the address in Section 10 and we will delete the order information we hold about you, except what we are required by law to keep. The in-app "Delete my data" button cannot remove these server-side records on its own.
+* **Website cart and checkout:** the cart lives only in your browser. A website checkout that is started but not paid is deleted from our server within two days; a paid one becomes an order record, kept as described above.
+* **Website invite list and marketing emails:** an unconfirmed address is deleted after 30 days. A confirmed contact is kept while you are on the newsletter list, and deleted one year after their emails ended. An unsubscribe leaves only a one-way hash of the address so we do not email you again. You can ask us to delete your details at any time. See Section 1(M).
 
 ---
 
@@ -180,7 +205,7 @@ Depending on where you live (for example the European Economic Area, the United 
 
 Because most of your information lives only on your device, you control it directly through the App and your device settings. For the order records we hold, email us and we will respond within the time the law allows (30 days in the EEA and UK, 45 days in California). We will not discriminate against you for exercising these rights.
 
-**Legal bases (EEA and UK):** We process order and delivery information because it is necessary to perform our contract with you (to deliver what you bought) and to comply with legal obligations (tax and accounting). We process Julia data with your consent, which you can withdraw at any time. We rely on our legitimate interests to prevent fraud, keep our service secure, measure our sales and pay referral commission. **California:** We do not sell or share personal information as those terms are defined in California law.
+**Legal bases (EEA and UK):** We process order and delivery information because it is necessary to perform our contract with you (to deliver what you bought) and to comply with legal obligations (tax and accounting). We process Julia data with your consent, which you can withdraw at any time. We send marketing emails only with your consent (the tick box and your confirmation), which you can withdraw at any time by unsubscribing; withdrawing does not affect what we did before. We rely on our legitimate interests to prevent fraud, keep our service secure, measure our sales and pay referral commission. **California:** We do not sell or share personal information as those terms are defined in California law.
 
 ---
 
