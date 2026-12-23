@@ -1,7 +1,7 @@
 # Privacy Policy for Veralux
 
 **Effective Date:** October 3, 2026
-**Last Updated:** December 17, 2026
+**Last Updated:** December 22, 2026
 
 This Privacy Policy explains how the developer of Veralux ("we," "us," or "our") handles information when you download, install, or use our mobile application, **Veralux** (the "Application" or "App"), or buy from our website, theveraluxgroup.com (Section 1(N)).
 
@@ -127,6 +127,7 @@ You can buy pieces on our website as well as in the App.
 
 * **Your cart.** "Add to cart" saves the pieces and sizes you chose in your browser's local storage, on your device. It is not a cookie, it is not sent to us, and it holds no personal details. It stays until you remove the pieces, buy them or clear your browser's data.
 * **What we receive.** Nothing about your cart reaches us until you press "Continue to payment". Then we receive your email address, name, delivery address and phone number, and the pieces and sizes you chose. We do not save these in your browser. We handle them as we handle an App order (Sections 1(C), 3 and 6). A checkout that you start but do not pay for is deleted from our server within two days.
+* **Referral, promo and gift card codes.** If you arrive by a link that carries a referral code, or type one, our server checks it and records the code and the time (Section 1(E)). Your browser's local storage then keeps a claim number for that code for 30 days, so it can be attached to your order; it holds no personal details, and the site tells you whether the code was recognised. A promo code or gift card code you type is sent to our server when you press "Continue to payment", so it can take the amount off and show you the total. A gift card's balance is set aside for your checkout until you pay or the checkout expires.
 * **Payment.** You pay on a page hosted by Stripe, not on our website. Your card details, or Apple Pay or Google Pay, go directly to Stripe and we never see or store the card number. We pass Stripe your email address, delivery address and the order amounts so that it can show you what you are paying and send you a receipt. Stripe may use cookies and its own fraud checks on that page, under its own privacy policy.
 * **No tracking.** Our website sets no cookies and has no analytics or advertising. The only script on it is our own, and it talks only to our server (Railway, in the United States).
 
