@@ -109,7 +109,7 @@ Like most online services, our server records technical details of requests, suc
 
 ### M. Website Invite List and Marketing Emails
 
-**What you give us.** If you ask for an invite on our website, we store the email address you type, your country (the United States, the United Kingdom or a member state of the European Union), your first name if you give it, your time zone as your browser reports it, where on the site you signed up, the date, and the version of the wording you agreed to beside the tick box. The tick box is never ticked for you.
+**What you give us.** If you ask for an invite on our website, we store the email address you type, your country if you choose one, your first name if you give it, your time zone as your browser reports it, where on the site you signed up, the date, and the version of the wording you agreed to beside the tick box. The tick box is never ticked for you.
 
 **Confirming.** We then send one email asking you to confirm your address. Until you press its button we send nothing else, and an address that is not confirmed within 30 days is deleted.
 
