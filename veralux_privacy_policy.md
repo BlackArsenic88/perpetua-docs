@@ -1,7 +1,7 @@
 # Privacy Policy for Veralux
 
 **Effective Date:** October 3, 2026
-**Last Updated:** December 22, 2026
+**Last Updated:** December 25, 2026
 
 This Privacy Policy explains how the developer of Veralux ("we," "us," or "our") handles information when you download, install, or use our mobile application, **Veralux** (the "Application" or "App"), or buy from our website, theveraluxgroup.com (Section 1(N)).
 
@@ -109,11 +109,13 @@ Like most online services, our server records technical details of requests, suc
 
 ### M. Website Invite List and Marketing Emails
 
-**What you give us.** If you ask for an invite on our website, we store the email address you type, your country (the United States, the United Kingdom or a member state of the European Union), which phone you told us you have (iPhone, Android or both), where on the site you signed up, the date, and the version of the wording you agreed to beside the tick box. The tick box is never ticked for you.
+**What you give us.** If you ask for an invite on our website, we store the email address you type, your country (the United States, the United Kingdom or a member state of the European Union), your first name if you give it, your time zone as your browser reports it, where on the site you signed up, the date, and the version of the wording you agreed to beside the tick box. The tick box is never ticked for you.
 
 **Confirming.** We then send one email asking you to confirm your address. Until you press its button we send nothing else, and an address that is not confirmed within 30 days is deleted.
 
-**What we send once you confirm.** We use your address to email you when the App is available for your phone and to send you news about Veralux. If you have an iPhone, this includes a short series of about six emails over two weeks about building a capsule wardrobe, followed by up to three check-in emails and then an occasional newsletter. If you told us you have Android only, we send one welcome email and then the occasional newsletter and the announcement that Veralux is available on Android. These emails promote Veralux; they are not order emails, and they are sent only to people who asked for them.
+**What we send once you confirm.** Everyone who confirms gets the same emails, whatever phone they have: up to ten emails over about five weeks about building a capsule wardrobe (the last three are check-ins), then a newsletter about once a month, and a message when Veralux is available on Android. If you stop responding to the check-ins we stop the newsletter, but we still send the one Android message unless you unsubscribe. If you are already a customer, or become one, the series stops and you get the newsletter only. These emails promote Veralux; they are not order emails, and they are sent only to people who asked for them.
+
+**Replies.** If you reply to one of these emails, a copy of the notice that you replied (your address and the subject) reaches our email provider so that the series stops.
 
 **What we record.** We record which of these emails we sent you, whether you clicked a link in them (our email provider, Resend, counts the clicks; we do not count whether you opened an email), whether you then placed an order and its amount, and the choices you make on the email preferences page. Your first name, if you give it, is used only to greet you. We do not combine this with what is on your device or with Julia, and we do not use it to decide what we show you in the App.
 
