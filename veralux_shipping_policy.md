@@ -89,10 +89,10 @@ Parcels may cross a customs border.
 
 | Where it is delivered | What checkout collects | What you may pay on delivery |
 |---|---|---|
-| United States | Sales tax, and import duties and fees | Nothing |
-| European Union | VAT | No customs duty on parcels sent from inside the EU |
-| United Kingdom | VAT, where shown at checkout | Import duty, and import VAT not shown as paid at checkout |
-| Everywhere else | No tax or duty | **Import duty, import VAT or GST, and courier handling fees** |
+| United States | Any sales tax shown, and import duties and fees | Nothing |
+| European Union | Any tax shown | No customs duty on parcels sent from inside the EU. A parcel sent from a warehouse outside the EU may be charged import duty, VAT and courier fees |
+| United Kingdom | Any tax shown | **Import duty, import VAT not paid at checkout, and courier handling fees** |
+| Everywhere else | Any tax shown; no import duty or import tax | **Import duty, import VAT or GST, and courier handling fees** |
 
 Where checkout does not collect them, these charges are **not part of your total**. You pay them to the courier or customs authority when asked. We cannot predict the amount; your customs office can tell you what applies. You are the importer of the goods and are responsible for making sure they may be brought into your country.
 

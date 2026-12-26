@@ -29,7 +29,7 @@ You agree that you will **not**:
 
 ## 2. Eligibility and Where We Deliver
 
-You must be at least 18 years old, or the age of majority where you live, to place an order. Veralux delivers to most countries, but **not to Russia, Belarus or Ukraine**, or anywhere that trade sanctions or export law closes to us. You may not order for delivery there, or forward a piece there. Outside the United States, the United Kingdom and the European Union you are the importer and pay any import duty and tax on delivery. Customers in Europe are charged in **euros**, and customers in the United States in **U.S. dollars**. Your bank or card issuer may apply its own currency conversion and fees.
+You must be at least 18 years old, or the age of majority where you live, to place an order. Veralux delivers to most countries, but **not to Russia, Belarus or Ukraine**, or anywhere that trade sanctions or export law closes to us. You may not order for delivery there, or forward a piece there. Outside the United States and the European Union you are the importer and pay any import duty and tax not collected at checkout. Customers in Europe are charged in **euros**, and customers in the United States in **U.S. dollars**. Your bank or card issuer may apply its own currency conversion and fees.
 
 ---
 
