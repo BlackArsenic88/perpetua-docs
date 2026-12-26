@@ -1,7 +1,7 @@
 # Terms of Use for Veralux
 
 **Effective Date:** October 3, 2026
-**Last Updated:** December 11, 2026
+**Last Updated:** December 25, 2026
 
 Please read these Terms of Use ("Terms") carefully before downloading, installing, or using **Veralux** (the "Application" or "App"), developed by Abraham Doe ("us," "we," or "our").
 
@@ -29,7 +29,7 @@ You agree that you will **not**:
 
 ## 2. Eligibility and Where We Deliver
 
-You must be at least 18 years old, or the age of majority where you live, to place an order. Veralux delivers only to addresses in the **United States, the United Kingdom, and the European Union**. Customers in the United Kingdom and the European Union are charged in **euros**, and customers in the United States in **U.S. dollars**. Your bank or card issuer may apply its own currency conversion and fees.
+You must be at least 18 years old, or the age of majority where you live, to place an order. Veralux delivers to most countries, but **not to Russia, Belarus or Ukraine**, or anywhere that trade sanctions or export law closes to us. You may not order for delivery there, or forward a piece there. Outside the United States, the United Kingdom and the European Union you are the importer and pay any import duty and tax on delivery. Customers in Europe are charged in **euros**, and customers in the United States in **U.S. dollars**. Your bank or card issuer may apply its own currency conversion and fees.
 
 ---
 
@@ -67,7 +67,7 @@ The capsule is a recommendation. You decide what to buy.
 
 Our [Refund and Return Policy](veralux_return_policy.md) forms part of these Terms. In summary:
 
-* **Window.** You have **14 days from delivery**. In the United States the piece must be requested and sent within that time. In the European Union and the United Kingdom you have 14 days to tell us and a further 14 days to send it back.
+* **Window.** You have **14 days from delivery**. In the United States and in other countries outside the European Union and the United Kingdom, the piece must be requested and sent within that time. In the European Union and the United Kingdom you have 14 days to tell us and a further 14 days to send it back.
 * **How.** Request the return from the order in **Profile → Transaction History**, or email us, and wait for our instructions before sending anything.
 * **Conditions.** Pieces must be unworn, with tags and original packaging. Some items cannot be returned unless faulty.
 * **Costs and refunds.** You pay return delivery when you change your mind or a piece does not fit; we pay when it is faulty or wrong. Refunds go to your original payment method.

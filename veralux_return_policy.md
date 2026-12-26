@@ -1,7 +1,7 @@
 # Return Policy for Veralux
 
 **Effective Date:** December 9, 2026
-**Last Updated:** December 12, 2026  
+**Last Updated:** December 25, 2026  
 
 This policy covers returns, refunds, exchanges and cancellations for goods bought through **Veralux** (the "App"), operated by Abraham Doe ("we," "us," or "our"). Veralux pieces are shipped by our supplier partners from their own warehouses.
 
@@ -12,6 +12,7 @@ This policy covers returns, refunds, exchanges and cancellations for goods bough
 ## 1. Return Window
 
 * **United States:** request your return and hand the parcel to the courier **within 14 days of delivery**. Both steps must happen inside the 14 days, so please ask early.
+* **All other countries outside the European Union and the United Kingdom:** the same 14 days as in the United States.
 * **European Union and United Kingdom:** you may cancel your purchase, for any reason, **within 14 days of delivery**. After telling us, you have a further 14 days to send the goods back. See Section 8.
 
 If an order arrives in several parcels, the 14 days for each piece starts when that piece is delivered.
@@ -51,6 +52,8 @@ If you are returning a piece because you changed your mind or it does not fit:
 * use a tracked service from **DHL, FedEx or UPS**. Ordinary post is not accepted by our suppliers' warehouses and the parcel may be sent back to you;
 * keep your proof of postage until you are refunded. The parcel is your responsibility until it arrives.
 
+**Outside the United States, the United Kingdom and the European Union,** returning a piece to the warehouse can be expensive and slow, sometimes more than the piece is worth, and you may also have export paperwork to complete. Check the courier's price before you send it. Declare the parcel as returned goods; any duty, tax or fee charged because it was not declared correctly may be deducted from your refund. Allow extra time for the parcel to arrive: it must be handed to the courier within the 14 days.
+
 If you live in the European Union or the United Kingdom and send a return another way, your legal rights are not affected, but please keep proof that you sent it.
 
 ---
@@ -63,7 +66,7 @@ If a piece arrives damaged or faulty, or is not what you ordered, tell us **with
 * a description of the problem;
 * clear photos showing the whole piece, its tag and the damage or error.
 
-Once the warehouse confirms the problem, we send you a prepaid return label. After the piece arrives back, we refund you in full, including what you paid to have it delivered. You never pay to return an item that is faulty or wrong.
+Once the warehouse confirms the problem, we send you a prepaid return label. Where no prepaid label is available for your country, we tell you how to send it and reimburse the reasonable cost of tracked return shipping. After the piece arrives back, we refund you in full, including what you paid to have it delivered. You never pay to return an item that is faulty or wrong.
 
 Your rights under consumer law for faulty or misdescribed goods may last longer than 14 days. This policy does not shorten them.
 
@@ -75,7 +78,8 @@ Your rights under consumer law for faulty or misdescribed goods may last longer 
 * **How:** to the card, Apple Pay or Google Pay method you paid with. Your bank may take several more business days to show it.
 * **What:** the price of the returned piece and the tax charged on it, in the currency you paid. Delivery charges are not refunded for change-of-mind or fit returns, except where the law requires.
 * **Currency:** we refund the amount charged. We are not responsible for exchange-rate differences or fees applied by your bank.
-* **Import charges:** customs duties and import taxes you paid to a carrier or authority are not collected by us and cannot be refunded by us. You may be able to reclaim them from your customs authority.
+* **Import charges paid at checkout (United States):** refunded in full if we cancel or cannot supply your order, and for the piece concerned if it is faulty or not what you ordered. They are not refunded for change-of-mind or fit returns, except where the law requires.
+* **Import charges paid to a carrier or authority:** we did not collect these and cannot refund them. You may be able to reclaim them from your customs authority.
 
 ---
 
@@ -123,7 +127,7 @@ If a piece sells out, the supplier cannot accept your order, or the price no lon
 
 ## 12. Refused or Uncollected Parcels
 
-Couriers usually try to deliver two or three times, and may hold a parcel at a collection point. If you do not collect it, refuse it (including because of customs charges), or gave a wrong address, it goes back to the warehouse. We then refund the price of the pieces once they are received, **less a €45 return fee** (or its equivalent in the currency you paid) and the original delivery charge. Where the law gives you a better refund, for example because you cancelled under Section 8, the law applies.
+Couriers usually try to deliver two or three times, and may hold a parcel at a collection point. If you do not collect it, refuse it (including because of customs charges), or gave a wrong address, it goes back to the warehouse. We then refund the price of the pieces once they are received, **less a €45 return fee** (or its equivalent in the currency you paid) and the original delivery charge. From outside the United States, the United Kingdom and the European Union, where bringing a parcel back costs more than €45, we deduct what it actually cost instead. Import charges you have paid or refused to pay are not refunded by us. Where the law gives you a better refund, for example because you cancelled under Section 8, the law applies.
 
 ---
 

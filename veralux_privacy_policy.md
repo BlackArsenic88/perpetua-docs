@@ -170,7 +170,7 @@ We share information only with the companies that need it to run the features yo
 * **Tax and fraud-prevention providers**, if we use them, receive only what is needed to calculate tax or review a payment.
 * **Authorities and advisers**, where the law requires it or where we need advice to protect our rights.
 
-Each of these companies handles your information under its own policy and legal obligations, and may process it in countries other than yours, including the United States and the European Union.
+Each of these companies handles your information under its own policy and legal obligations, and may process it in countries other than yours, including the United States and the European Union. To deliver an order, your name, address, phone number and email address are also sent to the courier and customs authorities in the country of delivery, whose data protection laws may differ from those where you live.
 
 ---
 

@@ -1,7 +1,7 @@
 # Shipping Policy for Veralux
 
 **Effective Date:** December 9, 2026
-**Last Updated:** December 9, 2026
+**Last Updated:** December 25, 2026
 
 This policy explains how goods bought through **Veralux** (the "App"), operated by Abraham Doe ("we," "us," or "our"), are delivered.
 
@@ -9,7 +9,7 @@ This policy explains how goods bought through **Veralux** (the "App"), operated 
 
 ## 1. Where We Deliver
 
-We deliver to addresses in the **United States**, the **United Kingdom** and the **European Union**. We cannot deliver elsewhere at present. Some remote areas or post office boxes may not be served by the courier; if so, we will contact you or cancel and refund the affected pieces.
+We deliver to most countries. We **do not deliver to Russia, Belarus or Ukraine**, or to any destination that trade sanctions or export law closes to us (including Cuba, Iran, North Korea and Syria). The countries we deliver to are the ones you can choose at checkout; they are listed with their prices below. Some remote areas or post office boxes may not be served by the courier, and a supplier may be unable to send a particular piece to your country; if so, we will contact you or cancel and refund the affected pieces.
 
 ---
 
@@ -19,7 +19,7 @@ Shipping is not included in product prices. The cost is:
 
 **a base fee for your destination and delivery method, plus a fee for each piece.**
 
-It is shown at checkout before you pay. Customers in the United Kingdom and the European Union are charged in euros; customers in the United States in U.S. dollars, converted from the euro rates below at the exchange rate shown at checkout.
+It is shown at checkout before you pay. Customers in Europe are charged in euros; everyone else in U.S. dollars, converted from the euro rates below at the exchange rate shown at checkout.
 
 ### Base fee per order
 
@@ -27,10 +27,21 @@ It is shown at checkout before you pay. Customers in the United Kingdom and the 
 |---|---|---|
 | United States | €28 | €42 |
 | United Kingdom | €22 | €37 |
-| Austria, Belgium, France, Germany, Italy, Luxembourg, Netherlands, Portugal, Slovenia, Spain | €21 | €31 |
-| Croatia, Denmark, Estonia, Finland, Greece, Ireland, Latvia, Lithuania, Sweden | €21 | €33 |
+| Austria, France, Germany, Monaco, Slovenia | €21 | €31 |
+| Canada | €35 | €42 |
+| Tajikistan | Not offered | €95 |
+| Australia, New Zealand | €40 | €60 |
+| China, Hong Kong SAR China | €29 | €57 |
+| Japan, Singapore | €35 | €56 |
+| Liechtenstein, Switzerland | €21 | €42 |
+| Belgium, Italy, Luxembourg, Netherlands, Portugal, Spain | €21 | €31 |
 | Bulgaria, Czechia, Hungary, Poland, Romania, Slovakia | €21 | €39 |
-| Cyprus, Malta | €28 | €42 |
+| Croatia, Denmark, Estonia, Finland, Greece, Ireland, Latvia, Lithuania, Sweden | €21 | €33 |
+| Cambodia, Indonesia, Laos, Macao SAR China, Malaysia, Philippines, South Korea, Taiwan, Thailand, Timor-Leste, Vietnam | €34 | €56 |
+| Albania, Andorra, Bosnia & Herzegovina, Cyprus, Gibraltar, Iceland, Kosovo, Malta, Moldova, Montenegro, North Macedonia, Norway, Serbia, Türkiye | €28 | €42 |
+| Algeria, Armenia, Bahrain, Bangladesh, Bhutan, Brunei, Egypt, India, Israel, Jordan, Kuwait, Lebanon, Libya, Morocco, Nepal, Oman, Pakistan, Palestinian Territories, Qatar, Saudi Arabia, Sri Lanka, Tunisia, United Arab Emirates | €36 | €95 |
+| Anguilla, Antigua & Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize, Bermuda, Bolivia, Brazil, British Virgin Islands, Caribbean Netherlands, Cayman Islands, Chile, Colombia, Costa Rica, Curaçao, Dominica, Dominican Republic, Ecuador, El Salvador, French Guiana, Grenada, Guadeloupe, Guatemala, Guyana, Haiti, Honduras, Jamaica, Martinique, Mexico, Montserrat, Nicaragua, Panama, Paraguay, Peru, Puerto Rico, Sint Maarten, South Africa, St. Kitts & Nevis, St. Lucia, St. Martin, St. Vincent & Grenadines, Suriname, Trinidad & Tobago, Turks & Caicos Islands, U.S. Virgin Islands, Uruguay, Venezuela | €37 | €60 |
+| Afghanistan, American Samoa, Angola, Benin, Botswana, Burkina Faso, Burundi, Cameroon, Cape Verde, Chad, Congo - Brazzaville, Congo - Kinshasa, Cook Islands, Côte d’Ivoire, Djibouti, Eritrea, Eswatini, Ethiopia, Faroe Islands, Fiji, French Polynesia, Gabon, Gambia, Georgia, Ghana, Greenland, Guam, Guinea, Iraq, Kazakhstan, Kenya, Kyrgyzstan, Lesotho, Liberia, Madagascar, Malawi, Maldives, Mali, Marshall Islands, Mauritania, Mauritius, Micronesia, Mongolia, Mozambique, Namibia, New Caledonia, Niger, Nigeria, Northern Mariana Islands, Palau, Papua New Guinea, Rwanda, Réunion, Samoa, Senegal, Seychelles, Tanzania, Togo, Tonga, Uganda, Uzbekistan, Vanuatu, Wallis & Futuna, Zambia, Zimbabwe | €43 | €95 |
 
 ### Fee per piece
 
@@ -50,6 +61,7 @@ Rates can change. The amount you see at checkout when you confirm is the amount 
 * **Processing:** after payment, we confirm your order with the supplier. The warehouse usually dispatches within **1 to 2 business days** of that confirmation.
 * **Delivery within the European Union:** usually about **3 business days** after dispatch.
 * **Delivery to the United States and the United Kingdom:** usually **3 to 7 business days** after dispatch. Parcels crossing a customs border often take the longer end of that range.
+* **Delivery everywhere else:** usually **3 to 10 business days** after dispatch. Remote places and slow customs clearance can take longer.
 
 Express uses a faster courier service where the warehouse sending your piece offers one.
 
@@ -73,9 +85,16 @@ Tracking for every parcel appears in **Profile → Transaction History**. Open t
 
 ## 6. Customs Duties and Import Taxes
 
-Parcels may cross a customs border, for example from the European Union to the United States or the United Kingdom.
+Parcels may cross a customs border.
 
-Unless the checkout shows that they are included, **customs duties, import taxes and courier handling fees are not part of your total**. You pay them to the courier or customs authority when asked. We cannot predict the amount. Your customs office can tell you what applies.
+| Where it is delivered | What checkout collects | What you may pay on delivery |
+|---|---|---|
+| United States | Sales tax, and import duties and fees | Nothing |
+| European Union | VAT | No customs duty on parcels sent from inside the EU |
+| United Kingdom | VAT, where shown at checkout | Import duty, and import VAT not shown as paid at checkout |
+| Everywhere else | No tax or duty | **Import duty, import VAT or GST, and courier handling fees** |
+
+Where checkout does not collect them, these charges are **not part of your total**. You pay them to the courier or customs authority when asked. We cannot predict the amount; your customs office can tell you what applies. You are the importer of the goods and are responsible for making sure they may be brought into your country.
 
 If you refuse a parcel because of these charges, see Section 12 of our [Refund and Return Policy](veralux_return_policy.md).
 
@@ -107,4 +126,4 @@ Goods are our responsibility until you, or someone you named, receive them. If a
 
 Email: abraham_doe@vynues.com and please include your order number.
 
-Nothing in this policy limits any right you have under consumer law. See also our [Privacy Policy](veralux_privacy_policy.md), [Return Policy](veralux_return_policy.md), and [Terms of Use](veralux_terms_of_use.md).
+Nothing in this policy limits any right you have under consumer law. See also our [Refund and Return Policy](veralux_return_policy.md), [Terms of Use](veralux_terms_of_use.md) and [Privacy Policy](veralux_privacy_policy.md).
